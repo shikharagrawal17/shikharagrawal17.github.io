@@ -1,6 +1,6 @@
 # Shikhar Agarwal - Personal Developer Portfolio 🚀
 
-> **Software Engineer II | Distributed Systems, Financial Infrastructure & Agentic AI**  
+> **Software Engineer | Distributed Systems, Financial Infrastructure & Agentic AI**  
 > Bengaluru, India • [LinkedIn](https://www.linkedin.com/in/shikhar-agarwal-17jan2002/) • [GitHub](https://github.com/shikharagrawal17/) • [Email](mailto:shikharagarwal1701@gmail.com)
 
 A high-converting, responsive, interactive, and modern personal developer portfolio website designed with a dark fintech/cyber game aesthetic. Built with 100% vanilla HTML5, CSS3, and JavaScript — zero build step required, ready for instant deployment to **GitHub Pages**.
